@@ -67,15 +67,15 @@
                     data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
                         <h6 class="collapse-header">Menu Berita:</h6>
-                        <a class="collapse-item" href="#">Semua Berita</a>
-                        <a class="collapse-item" href="#">Tambah Berita</a>
+                        <a class="collapse-item" blade href="{{ route('articles.index') }}">Semua Berita</a>
+                        <a class="collapse-item" blade href="{{ route('articles.create') }}">Tambah Berita</a>
                     </div>
                 </div>
             </li>
 
             <!-- Nav Item: Kategori -->
             <li class="nav-item">
-                <a class="nav-link" href="#">
+                <a class="nav-link" blade href="{{ route('categories.index') }}">
                     <i class="fas fa-fw fa-tags"></i>
                     <span>Kategori</span>
                 </a>
@@ -124,7 +124,7 @@
                             <!-- Dropdown: User -->
                             <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
                                 aria-labelledby="userDropdown">
-                                <a class="dropdown-item" href="#">
+                                <a class="dropdown-item" href="{{ route('profile.edit') }}">
                                     <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
                                     Profil
                                 </a>
